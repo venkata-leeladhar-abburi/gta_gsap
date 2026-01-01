@@ -1,0 +1,15 @@
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/all';
+gsap.registerPlugin
+
+const App = () => {
+  return (
+    <main>
+        <div>
+            <h1 className='text-3xl text-indigo-800'>Welcome to the world of GTA</h1>
+        </div>
+   </main>
+  )
+}
+
+export default App
