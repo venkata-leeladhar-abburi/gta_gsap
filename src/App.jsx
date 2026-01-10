@@ -1,13 +1,18 @@
 import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/all';
-gsap.registerPlugin
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
+import NavBar from './sections/NavBar';
+import Hero from './sections/Hero';
+import ComingSoon from './sections/ComingSoon';
+
+
 
 const App = () => {
   return (
     <main>
-        <div>
-            <h1 className='text-3xl text-indigo-800'>Welcome to the world of GTA</h1>
-        </div>
+        <ComingSoon />
+        <NavBar />
+        <Hero />
    </main>
   )
 }
