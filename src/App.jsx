@@ -21,10 +21,10 @@ const App = () => {
         <NavBar />
         <Hero />
         <FirstVideo />
-        <SecondVideo />
-        <PostCard />
         <Jason />
+        <SecondVideo />
         <Lucia />
+        <PostCard />
         <Final />
         <Outro /> 
    </main>
